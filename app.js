@@ -864,9 +864,7 @@
         </div>
         <div class="study-card-body">
           <ul>${pointsHtml}</ul>
-          <div class="cs-callout">
-            <strong>Отличие от C#:</strong> ${escapeHtml(topic.csDiff)}
-          </div>
+          ${topic.csDiff ? `<div class="cs-callout"><strong>Примечание:</strong> ${escapeHtml(topic.csDiff)}</div>` : ''}
         </div>
       `;
 
